@@ -1,0 +1,1 @@
+Run ZAP active scan on http://localhost/vuln_xss_portal_simple
